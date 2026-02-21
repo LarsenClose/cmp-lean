@@ -1,0 +1,10 @@
+name = "CMP"
+version = "0.1.0"
+defaultTargets = ["cmp"]
+
+[[lean_lib]]
+name = "CMP"
+
+[[lean_exe]]
+name = "cmp"
+root = "Main"
